@@ -1,121 +1,18 @@
-<!doctype html>
-<html lang="ja"><head>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>音声学ライブラリ｜語音出版</title>
-<meta name="description" content="音声研究の方法を、測定・自動化・統計・実験設計・記述の各面から扱う叢書「音声学ライブラリ」。既刊4巻と続刊の案内。">
-<link rel="canonical" href="https://labphonlab.github.io/gensou-shuppan-web/onseigaku-library/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="語音出版">
-<meta property="og:title" content="音声学ライブラリ｜語音出版">
-<meta property="og:description" content="音声研究の方法を、測定・自動化・統計・実験設計・記述の各面から扱う叢書「音声学ライブラリ」。既刊4巻と続刊の案内。">
-<meta property="og:url" content="https://labphonlab.github.io/gensou-shuppan-web/onseigaku-library/">
-<meta property="og:image" content="https://labphonlab.github.io/gensou-shuppan-web/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10161C">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=a2a8c5de">
-</head><body>
-<a class="skip" href="#main">本文へ移動</a>
-<header class="site"><div class="wrap">
-<a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<nav class="site" aria-label="サイト"><ul><li><a href="../onseigaku-library/" aria-current="page">書籍</a></li><li><a href="../apps/">アプリ</a></li><li><a href="../support/">サポート</a></li><li><a href="../about/">語音出版について</a></li><li><a class="cta" href="../contact/">お問い合わせ</a></li></ul></nav>
-</div></header>
-<main class="wrap" id="main">
-<p class="eyebrow">PHONETICS LIBRARY</p>
-<h1>音声学ライブラリ</h1>
-<p class="lead">音声研究の方法を、測定・自動化・統計・実験設計・記述の各面から扱う叢書です。</p>
-<div class="prose">
-<p>音声学・音韻論を学ぶ学部上級生から大学院生、そして自分の研究に方法論を持ち込みたい研究者に向けた叢書です。理論の解説ではなく、<b>どうデータを集め、どう測り、どう検証し、どう報告するか</b>を扱います。</p>
-<p>巻は三つの部門に分かれます。<b>概説</b>は分野の見取り図、<b>研究法</b>は測定と分析の手順、<b>各論</b>は個別の主題です。背表紙と巻番号の色が部門に対応します。</p>
-</div>
-
-<h2>既刊<span class="en">PUBLISHED</span></h2>
-<article class="entry" id="vol1">
-<div class="cover"><img src="../assets/covers/vol1.jpg" alt="『Praatで学ぶ音声研究の方法』の表紙" width="320" height="512" loading="lazy"></div>
-<div>
-<p class="meta" style="margin-bottom:8px"><span>第1巻</span><span class="tag methods">研究法</span><span class="tag live">刊行済</span></p>
-<h3>Praatで学ぶ音声研究の方法</h3>
-<p class="vs">測定・自動化・コーパス分析</p>
-<p class="desc">Praatの画面操作ができる段階から、研究のために使いこなす段階へ。数百・数千のWAVファイルの一括測定、TextGridの自動処理、コーパス研究、測定の信頼性の評価、知覚実験の刺激作成、論文用の図版、再現可能な研究の実践までを扱う。説明・コマンド・スクリプトはすべてPraat 7.0.02で作成し、実機で動作を確かめている。</p>
-<dl><dt>著者</dt><dd>石原健</dd><dt>付属物</dt><dd>公開スクリプト（MIT License）・実習データ（CC BY 4.0）</dd></dl>
-<p class="meta"><a class="btn primary" href="https://www.amazon.co.jp/s?k=Praat%E3%81%A7%E5%AD%A6%E3%81%B6%E9%9F%B3%E5%A3%B0%E7%A0%94%E7%A9%B6%E3%81%AE%E6%96%B9%E6%B3%95+%E8%A8%80%E5%8F%A2%E5%87%BA%E7%89%88">Amazon で探す</a><a class="btn" href="../support/praat/">サポート・正誤表</a></p>
-</div></article><article class="entry" id="vol2">
-<div class="cover"><img src="../assets/covers/vol2.jpg" alt="『音声分析自動化マニュアル』の表紙" width="320" height="512" loading="lazy"></div>
-<div>
-<p class="meta" style="margin-bottom:8px"><span>第2巻</span><span class="tag methods">研究法</span><span class="tag live">刊行済</span></p>
-<h3>音声分析自動化マニュアル</h3>
-<p class="vs">Praat・Parselmouth・Google Colabによる実装</p>
-<p class="desc">研究が本格化し、扱うファイルが100を超えたとき、マウス操作だけでは立ちゆかなくなる。Parselmouthを使い、Praatの測定機能をPythonから呼び出して自動化する方法を扱う。環境構築から、F0・フォルマント・スペクトルの測定、TextGrid処理、大規模バッチ処理、音声の再合成、実験刺激の生成までを、Google Colabで動くNotebookとともに示す。</p>
-<dl><dt>著者</dt><dd>石原健</dd><dt>付属物</dt><dd>公開Notebook 9本・購入者向け実習データ</dd></dl>
-<p class="meta"><a class="btn primary" href="https://www.amazon.co.jp/dp/B0GNS5VNSS">Amazon</a><a class="btn" href="../support/#vol2">サポート・正誤表</a></p>
-</div></article><article class="entry" id="vol3">
-<div class="cover"><img src="../assets/covers/vol3.jpg" alt="『音声研究のための統計解析』の表紙" width="320" height="512" loading="lazy"></div>
-<div>
-<p class="meta" style="margin-bottom:8px"><span>第3巻</span><span class="tag methods">研究法</span><span class="tag live">刊行済</span></p>
-<h3>音声研究のための統計解析</h3>
-<p class="vs">RとColaboratoryで学ぶ実践ハンドブック</p>
-<p class="desc">音声学を専攻する学部上級生から大学院生に向けた、RとGoogle Colaboratoryによる統計解析の実践ハンドブック。記述統計から混合効果モデル、GAMM、ベイズ推定、音声知覚データの分析、検定力の見積もりまでを扱う。コードの出力はすべて実際に実行して確かめたもので、各章の「よくある誤り」の節では、誤った分析が何を生むかを実行できるコードで示す。</p>
-<dl><dt>著者</dt><dd>石原健</dd><dt>付属物</dt><dd>章ごとのR Notebook 19本</dd></dl>
-<p class="meta"><a class="btn primary" href="https://www.amazon.co.jp/dp/B0HJ7G1LX7">Amazon</a><a class="btn" href="../support/#vol3">サポート・正誤表</a></p>
-</div></article><article class="entry" id="vol4">
-<div class="cover"><img src="../assets/covers/vol4.jpg" alt="『実験音韻論の方法』の表紙" width="320" height="512" loading="lazy"></div>
-<div>
-<p class="meta" style="margin-bottom:8px"><span>第4巻</span><span class="tag methods">研究法</span><span class="tag live">刊行済</span></p>
-<h3>実験音韻論の方法</h3>
-<p class="vs">音韻理論をデータで検証する</p>
-<p class="desc">音韻理論は、どうすればデータによって検証できるのか。音響分析・産出実験・知覚実験・コーパス研究・統計モデリング・機械学習を横断しながら、実験音韻論の研究の進め方を日本語で体系的に示す方法論書。操作の解説にとどめず、それぞれの手法がどのような理論的な問いを検証するためにあるのかを軸に据える。</p>
-<dl><dt>著者</dt><dd>石原健</dd><dt>付属物</dt><dd>分析コードとNotebook（GitHub）</dd></dl>
-<p class="meta"><a class="btn primary" href="https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E9%9F%B3%E9%9F%BB%E8%AB%96%E3%81%AE%E6%96%B9%E6%B3%95+%E8%A8%80%E5%8F%A2%E5%87%BA%E7%89%88">Amazon で探す</a><a class="btn" href="../support/#vol4">サポート・正誤表</a></p>
-</div></article>
-
-<h2>続刊<span class="en">FORTHCOMING</span></h2>
-<p class="small muted">刊行時期は決まりしだいお知らせします。書名は仮題を含みます。</p>
-<div class="vol"><div class="num methods">5</div><div>
-<p class="vt">音声知覚</p><p class="meta"><span class="tag">続刊</span></p></div></div>
-<div class="vol"><div class="num methods">6</div><div>
-<p class="vt">自発話の非流暢性</p><p class="meta"><span class="tag">続刊</span></p></div></div>
-<div class="vol"><div class="num methods">7</div><div>
-<p class="vt">音声研究のための機械学習</p><p class="meta"><span class="tag">続刊</span></p></div></div>
-<div class="vol"><div class="num topics">8</div><div>
-<p class="vt">相互行為音声学</p><p class="meta"><span class="tag">続刊</span><span class="tag topics">各論</span></p></div></div>
-<div class="vol"><div class="num survey">9</div><div>
-<p class="vt">言語音声の設計図</p><p class="vs">旧第5巻を専門書として改訂</p><p class="meta"><span class="tag">続刊</span><span class="tag survey">概説</span></p></div></div>
-
-<div class="note warn" id="renumber"><p><b>巻番号の変更について（2026年12月10日）</b><br>
-旧第5巻『言語音声の設計図——13言語が明かす普遍性と多様性』は電子版の販売を終えました。専門書として内容を改め、第9巻として刊行する予定です。これに合わせて、第5巻以降の巻を内容のつながりの順に並べ直しました。旧第5巻をお持ちの方への正誤情報は<a href="../support/#old-vol5">サポートページ</a>に残しています。</p></div>
-
-<h2>共通の方針<span class="en">EDITORIAL POLICY</span></h2>
-<table>
-<tr><th scope="row">コード</th><td>掲載するコードはすべて実行して確かめています。実行していないコードは載せません。</td></tr>
-<tr><th scope="row">数値</th><td>出典のある数値と、著者自身のデータによる数値を区別して書きます。</td></tr>
-<tr><th scope="row">限界</th><td>方法の限界と、その方法では分からないことを明記します。</td></tr>
-<tr><th scope="row">版</th><td>ソフトウェアのバージョンを明記し、検証した版を記録します。</td></tr>
-<tr><th scope="row">配布</th><td>コードとNotebookは公開GitHubを正本とし、刊行時点の固定版をReleaseで保存します。購入者限定の素材はコードと分けて提供します。</td></tr>
-<tr><th scope="row">訂正</th><td>誤りは<a href="../support/">サポートページ</a>に掲載し、次の更新版で直します。</td></tr>
-</table>
-
-</main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<p style="margin-top:14px">音声学・音韻論の研究方法を扱う専門書と、<br>音声を測って学ぶためのアプリをつくっています。</p></div>
-<div><h2>出版物</h2><ul>
-<li><a href="../onseigaku-library/">音声学ライブラリ</a></li>
-<li><a href="../apps/">アプリ</a></li></ul></div>
-<div><h2>サポート</h2><ul>
-<li><a href="../support/">書籍のサポート・正誤表</a></li>
-<li><a href="../apps/speechscope/">SpeechScope</a></li>
-<li><a href="../apps/sp4ev-lab/">Sp4Ev Lab</a></li></ul></div>
-<div><h2>語音出版</h2><ul>
-<li><a href="../about/">語音出版について</a></li>
-<li><a href="../contact/">お問い合わせ</a></li>
-<li><a href="../privacy/">プライバシーポリシー</a></li>
-<li><a href="../legal/">特定商取引法に基づく表記</a></li></ul></div>
-</div>
-<p class="copy">© 2026 語音出版</p>
-</div></footer>
-</body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移転しました｜音声学ライブラリ</title>
+<link rel="canonical" href="https://labphonlab.github.io/phonetics-library/onseigaku-library/">
+<script>
+location.replace("https://labphonlab.github.io/phonetics-library/onseigaku-library/" + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://labphonlab.github.io/phonetics-library/onseigaku-library/">
+</head>
+<body>
+<h1>このページは移転しました</h1>
+<p>新しい場所：<a href="https://labphonlab.github.io/phonetics-library/onseigaku-library/">https://labphonlab.github.io/phonetics-library/onseigaku-library/</a></p>
+<p>自動で移動しないときは、上のリンクを開いてください。</p>
+</body>
+</html>

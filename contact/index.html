@@ -1,104 +1,18 @@
-<!doctype html>
-<html lang="ja"><head>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>お問い合わせ｜語音出版</title>
-<meta name="description" content="語音出版へのお問い合わせ。書籍・アプリのご質問、誤り・不具合の報告、授業での採用、講演・執筆・共同研究のご依頼。">
-<link rel="canonical" href="https://labphonlab.github.io/gensou-shuppan-web/contact/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="語音出版">
-<meta property="og:title" content="お問い合わせ｜語音出版">
-<meta property="og:description" content="語音出版へのお問い合わせ。書籍・アプリのご質問、誤り・不具合の報告、授業での採用、講演・執筆・共同研究のご依頼。">
-<meta property="og:url" content="https://labphonlab.github.io/gensou-shuppan-web/contact/">
-<meta property="og:image" content="https://labphonlab.github.io/gensou-shuppan-web/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10161C">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=a2a8c5de">
-</head><body>
-<a class="skip" href="#main">本文へ移動</a>
-<header class="site"><div class="wrap">
-<a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<nav class="site" aria-label="サイト"><ul><li><a href="../onseigaku-library/">書籍</a></li><li><a href="../apps/">アプリ</a></li><li><a href="../support/">サポート</a></li><li><a href="../about/">語音出版について</a></li><li><a class="cta" href="../contact/" aria-current="page">お問い合わせ</a></li></ul></nav>
-</div></header>
-<main class="wrap" id="main">
-<h1>お問い合わせ</h1>
-<p class="lead">書籍・アプリについてのご質問、誤りや不具合のご報告、授業での採用や講演・執筆のご依頼を、このフォームでお受けしています。</p>
-
-<div class="topic-guide">
-<div><b>書籍の誤り・コードの不具合</b>書名・版（奥付の年月）・該当箇所を添えてください。確かめたうえで<a href="../support/">サポートページ</a>に掲載します。</div>
-<div><b>アプリの不具合</b>アプリのバージョン、端末と OS のバージョン、操作の手順を添えてください。</div>
-<div><b>ご依頼・ご相談</b>授業での採用、講演・研修、執筆・監修、共同研究など。日程やご予算が決まっていればお書き添えください。</div>
-</div>
-
-<form class="contact" id="contact-form" data-thanks="thanks/" action="https://docs.google.com/forms/d/e/1FAIpQLSdLhgWZYnkLQAb0KRtTE2rfhNnPIqi91j2bmAsXGkMmW2fY2g/formResponse" method="post" novalidate>
-<div class="field"><label for="f-topic">ご用件<span class="req">必須</span></label>
-<select id="f-topic" name="topic" required><option value="errata">書籍の誤り・不具合の報告</option><option value="book">書籍の内容についての質問</option><option value="files">コード・Notebook・配布物が動かない／開けない</option><option value="app">アプリの不具合・ご質問</option><option value="adoption">授業・研究室での採用、機関での導入</option><option value="request">講演・研修・執筆・監修のご依頼</option><option value="research">共同研究・研究のご相談</option><option value="tools">研究・授業用ツールの利用のご相談</option><option value="feedback">ご感想</option><option value="other">その他</option></select></div>
-
-<div class="field" data-need="book"><label for="f-book">対象の書籍<span class="req">必須</span></label>
-<select id="f-book" name="book"><option value="">選んでください</option><option value="第1巻『Praatで学ぶ音声研究の方法』">第1巻　Praatで学ぶ音声研究の方法</option><option value="第2巻『音声分析自動化マニュアル』">第2巻　音声分析自動化マニュアル</option><option value="第3巻『音声研究のための統計解析』">第3巻　音声研究のための統計解析</option><option value="第4巻『実験音韻論の方法』">第4巻　実験音韻論の方法</option><option value="旧第5巻『言語音声の設計図』">旧第5巻　言語音声の設計図</option><option value="その他の書籍">その他の書籍（本文に書名をお書きください）</option></select></div>
-<div class="field" data-need="book"><label for="f-where">該当箇所<span class="opt">任意</span></label>
-<input type="text" id="f-where" name="where" placeholder="例：第3章 3.2節、Script 8.4、ch05_linear_mixed_models.ipynb">
-<span class="hint">版（奥付の年月）、章・節・ページ、スクリプト名など、分かる範囲で。</span></div>
-
-<div class="field" data-need="app"><label for="f-app">対象のアプリ<span class="req">必須</span></label>
-<select id="f-app" name="app"><option value="">選んでください</option><option value="speechscope">SpeechScope 実験音声学</option><option value="sp4ev-lab">Sp4Ev Lab</option></select></div>
-<div class="field" data-need="app"><label for="f-env">バージョンと端末<span class="opt">任意</span></label>
-<input type="text" id="f-env" name="env" placeholder="例：アプリ 1.0／iPad Air（第5世代）／iPadOS 18.2">
-<span class="hint">アプリのバージョンは、アプリの設定画面で確かめられます。</span></div>
-
-<div class="field" data-need="tool"><label for="f-tool">対象のツール<span class="opt">任意</span></label>
-<select id="f-tool" name="tool"><option value="">選んでください</option><option>Praat JA</option><option>母音フォルマントチャート</option><option>音声知覚 識別課題アプリ</option></select></div>
-
-<div class="field" data-need="free tool"><label for="f-org">ご所属<span class="opt">任意</span></label>
-<input type="text" id="f-org" name="org" autocomplete="organization" placeholder="例：〇〇大学 文学部"></div>
-
-<div class="field"><label for="f-body">内容<span class="req">必須</span></label>
-<textarea id="f-body" name="entry.1105158597" required></textarea>
-<span class="hint" id="f-body-hint">できるだけ具体的にお書きください。</span></div>
-
-<div class="field"><label for="f-name">お名前<span class="opt">任意・ペンネーム可</span></label>
-<input type="text" id="f-name" name="entry.101981718" autocomplete="name"></div>
-<div class="field"><label for="f-email">メールアドレス<span class="req">返信を希望する場合は必須</span></label>
-<input type="email" id="f-email" name="entry.760952157" autocomplete="email" inputmode="email"></div>
-
-<div class="hp" aria-hidden="true"><label>空欄のまま送信してください<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-
-<label class="check"><input type="checkbox" id="f-agree" required><span><a href="../privacy/">プライバシーポリシー</a>に同意して送信します。</span></label>
-
-<div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-<div><button class="btn primary" type="submit" id="f-submit">送信する</button></div>
-
-<input type="hidden" name="entry.782726827" id="h-subject">
-<input type="hidden" name="entry.2138943340" id="h-type">
-</form>
-
-<p class="fine" style="margin-top:28px">送信した内容は、Google フォームを通じて語音出版の窓口に届きます。フォームが使えない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdLhgWZYnkLQAb0KRtTE2rfhNnPIqi91j2bmAsXGkMmW2fY2g/viewform">Google フォームの画面</a>から直接お送りいただけます。</p>
-
-</main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<p style="margin-top:14px">音声学・音韻論の研究方法を扱う専門書と、<br>音声を測って学ぶためのアプリをつくっています。</p></div>
-<div><h2>出版物</h2><ul>
-<li><a href="../onseigaku-library/">音声学ライブラリ</a></li>
-<li><a href="../apps/">アプリ</a></li></ul></div>
-<div><h2>サポート</h2><ul>
-<li><a href="../support/">書籍のサポート・正誤表</a></li>
-<li><a href="../apps/speechscope/">SpeechScope</a></li>
-<li><a href="../apps/sp4ev-lab/">Sp4Ev Lab</a></li></ul></div>
-<div><h2>語音出版</h2><ul>
-<li><a href="../about/">語音出版について</a></li>
-<li><a href="../contact/">お問い合わせ</a></li>
-<li><a href="../privacy/">プライバシーポリシー</a></li>
-<li><a href="../legal/">特定商取引法に基づく表記</a></li></ul></div>
-</div>
-<p class="copy">© 2026 語音出版</p>
-</div></footer>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移転しました｜音声学ライブラリ</title>
+<link rel="canonical" href="https://labphonlab.github.io/phonetics-library/contact/">
 <script>
-window.GS_CONTACT = {topics: {"errata": {"label": "書籍の誤り・不具合の報告", "type": "誤字脱字のご報告", "need": "book"}, "book": {"label": "書籍の内容についての質問", "type": "内容への質問", "need": "book"}, "files": {"label": "コード・Notebook・配布物が動かない／開けない", "type": "内容への質問", "need": "book"}, "app": {"label": "アプリの不具合・ご質問", "type": "その他", "need": "app"}, "adoption": {"label": "授業・研究室での採用、機関での導入", "type": "その他", "need": "free"}, "request": {"label": "講演・研修・執筆・監修のご依頼", "type": "その他", "need": "free"}, "research": {"label": "共同研究・研究のご相談", "type": "その他", "need": "free"}, "tools": {"label": "研究・授業用ツールの利用のご相談", "type": "その他", "need": "tool"}, "feedback": {"label": "ご感想", "type": "ご感想", "need": "free"}, "other": {"label": "その他", "type": "その他", "need": "free"}}, apps: {"speechscope": "SpeechScope 実験音声学", "sp4ev-lab": "Sp4Ev Lab"}};
+location.replace("https://labphonlab.github.io/phonetics-library/contact/" + location.search + location.hash);
 </script>
-<script src="../assets/js/contact.js?v=f53c7a2b" defer></script></body></html>
+<meta http-equiv="refresh" content="0; url=https://labphonlab.github.io/phonetics-library/contact/">
+</head>
+<body>
+<h1>このページは移転しました</h1>
+<p>新しい場所：<a href="https://labphonlab.github.io/phonetics-library/contact/">https://labphonlab.github.io/phonetics-library/contact/</a></p>
+<p>自動で移動しないときは、上のリンクを開いてください。</p>
+</body>
+</html>

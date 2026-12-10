@@ -1,145 +1,18 @@
-<!doctype html>
-<html lang="ja"><head>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>『Praatで学ぶ音声研究の方法』サポート｜語音出版</title>
-<meta name="description" content="『Praatで学ぶ音声研究の方法——測定・自動化・コーパス分析』（音声学ライブラリ 第1巻）の実習データ・公開スクリプト・正誤表・更新履歴。">
-<link rel="canonical" href="https://labphonlab.github.io/gensou-shuppan-web/support/praat/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="語音出版">
-<meta property="og:title" content="『Praatで学ぶ音声研究の方法』サポート｜語音出版">
-<meta property="og:description" content="『Praatで学ぶ音声研究の方法——測定・自動化・コーパス分析』（音声学ライブラリ 第1巻）の実習データ・公開スクリプト・正誤表・更新履歴。">
-<meta property="og:url" content="https://labphonlab.github.io/gensou-shuppan-web/support/praat/">
-<meta property="og:image" content="https://labphonlab.github.io/gensou-shuppan-web/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10161C">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../assets/style.css?v=a2a8c5de">
-<style>.abridged td,.log td{overflow-wrap:anywhere}.log code{white-space:normal;overflow-wrap:anywhere}.abridged code{font-size:.85em}</style>
-</head><body>
-<a class="skip" href="#main">本文へ移動</a>
-<header class="site"><div class="wrap">
-<a class="brand" href="../../">語音出版<span>GO-ON PRESS</span></a>
-<nav class="site" aria-label="サイト"><ul><li><a href="../../onseigaku-library/">書籍</a></li><li><a href="../../apps/">アプリ</a></li><li><a href="../../support/" aria-current="page">サポート</a></li><li><a href="../../about/">語音出版について</a></li><li><a class="cta" href="../../contact/">お問い合わせ</a></li></ul></nav>
-</div></header>
-<main class="wrap" id="main">
-<h1>Praatで学ぶ音声研究の方法</h1>
-<p class="lead">測定・自動化・コーパス分析（音声学ライブラリ 第1巻）のサポートページです。実習データと公開スクリプトの入手先、正誤表、更新履歴を掲載します。</p>
-<p class="updated">最終更新：2026年10月5日</p>
-<nav class="toc" aria-label="このページの内容"><ol>
-<li><a href="#download">実習データとスクリプト</a></li>
-<li><a href="#abridged">紙版で途中を省略したスクリプト</a></li>
-<li><a href="#start">最初にすること</a></li>
-<li><a href="#env">動作環境</a></li>
-<li><a href="#errata">正誤・既知の不具合</a></li>
-<li><a href="#history">更新履歴</a></li>
-<li><a href="#contact">お問い合わせ</a></li>
-</ol></nav>
-
-<section class="vol-support" id="download">
-<h2>実習データとスクリプト</h2>
-<table>
-<tr><th scope="row">実習データ</th><td>実習データZIP（約27 MB、パスワードなし）。ダウンロード先は本書の付録Aに載せています<br>
-本書の付属データ6フォルダ（<code>test_data</code>・<code>jp_vowels</code>・<code>en_jp_stops</code>・<code>spontaneous_sample</code>・<code>batch_100files</code>・<code>stimuli</code>）。すべて合成音声とTextGridです。CC BY 4.0</td></tr>
-<tr><th scope="row">公開スクリプト</th><td><a href="https://github.com/labphonlab/praat-book-scripts/releases/tag/v1.0.5">刊行時固定版 v1.0.5</a>（ZIPとSHA-256チェックサム）<br>
-最新版は<a href="https://github.com/labphonlab/praat-book-scripts">GitHubリポジトリ（main）</a>。本書のスクリプトの完全版と研究実務向けのスクリプト。MIT License</td></tr>
-</table>
-<p class="fine">実習データは研究のデータとして分析しないでください。スクリプトの動作確認と操作の練習のための合成音声です。</p>
-</section>
-
-<section class="vol-support" id="abridged">
-<h2>紙版で途中を省略したスクリプト</h2>
-<p class="small">紙版では、次の20本のスクリプトの途中を「（中略）」として省いています。省いたのは、出力ファイルの準備や後片付けなど本文で説明していない部分です。全文は電子版と、公開スクリプトの <code>book/</code> フォルダにあります（下のリンクから表示できます）。実際に動かすときは、公開スクリプトのファイルをお使いください。</p>
-<table class="abridged">
-<tr><th scope="row">第2章</th><td>Script 2.1　F0統計量の一括抽出<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/pitch_stats_batch.praat"><code>pitch_stats_batch.praat</code></a></td></tr>
-<tr><th scope="row">第3章</th><td>Script 3.1　母音区間のF1・F2・F3の一括抽出<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/formant_batch.praat"><code>formant_batch.praat</code></a></td></tr>
-<tr><th scope="row">第3章</th><td>Script 3.2　bandwidthで絞り込む抽出<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/formant_bw_filter.praat"><code>formant_bw_filter.praat</code></a></td></tr>
-<tr><th scope="row">第4章</th><td>Script 4.2　スペクトログラムとTextGridのPDF一括出力<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/spectrogram_export_batch.praat"><code>spectrogram_export_batch.praat</code></a></td></tr>
-<tr><th scope="row">第5章</th><td>Script 5.1　評定者内の信頼性（ICC・κ）<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/reliability_intra.praat"><code>reliability_intra.praat</code></a></td></tr>
-<tr><th scope="row">第5章</th><td>Script 5.2　評定者間の境界一致率<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/reliability_inter.praat"><code>reliability_inter.praat</code></a></td></tr>
-<tr><th scope="row">第5章</th><td>Script 5.3　境界位置の差のCSV出力<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/boundary_diff_export.praat"><code>boundary_diff_export.praat</code></a></td></tr>
-<tr><th scope="row">第7章</th><td>Script 7.1　非流暢性の頻度の計測<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/disfluency_count.praat"><code>disfluency_count.praat</code></a></td></tr>
-<tr><th scope="row">第7章</th><td>Script 7.2　発話速度の一括計算<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/speech_rate_batch.praat"><code>speech_rate_batch.praat</code></a></td></tr>
-<tr><th scope="row">第8章</th><td>Script 8.4　エラー処理付きのバッチ処理<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/script_8_4_batch_full.praat"><code>script_8_4_batch_full.praat</code></a></td></tr>
-<tr><th scope="row">第8章</th><td>Script 8.5　メタデータの統合<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/metadata_merge.praat"><code>metadata_merge.praat</code></a></td></tr>
-<tr><th scope="row">第8章</th><td>Script 8.6　品質の自動チェック<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/qa_check.praat"><code>qa_check.praat</code></a></td></tr>
-<tr><th scope="row">第10章</th><td>Script 10.2　tier間の照合<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/10_2_tier_cross.praat"><code>10_2_tier_cross.praat</code></a></td></tr>
-<tr><th scope="row">第10章</th><td>Script 10.4　指定ラベルの持続時間の計測<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/10_4_duration_extract.praat"><code>10_4_duration_extract.praat</code></a></td></tr>
-<tr><th scope="row">第11章</th><td>Script 11.1　日本語母音の一括測定<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/vowel_extractor.praat"><code>vowel_extractor.praat</code></a></td></tr>
-<tr><th scope="row">第13章</th><td>Script 13.1　VOT連続体の生成<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/vot_continuum.praat"><code>vot_continuum.praat</code></a></td></tr>
-<tr><th scope="row">第15章</th><td>Script 15.1　制約付きランダム化<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/randomize_stimuli.praat"><code>randomize_stimuli.praat</code></a></td></tr>
-<tr><th scope="row">第15章</th><td>Script 15.4　ExperimentMFCの結果をR用CSVに変換<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/mfc_to_r.praat"><code>mfc_to_r.praat</code></a></td></tr>
-<tr><th scope="row">第16章</th><td>Script 16.2　母音空間図の作成<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/vowel_space_plot.praat"><code>vowel_space_plot.praat</code></a></td></tr>
-<tr><th scope="row">第18章</th><td>Script 18.1　研究プロジェクトのフォルダ構成の生成<br><a href="https://github.com/labphonlab/praat-book-scripts/blob/main/book/create_research_project.praat"><code>create_research_project.praat</code></a></td></tr>
-</table>
-</section>
-
-<section class="vol-support" id="start">
-<h2>最初にすること</h2>
-<ol class="small">
-<li>本書の付録Aに載せたURLから実習データZIPをダウンロードし、展開する</li>
-<li>公開スクリプトの刊行時固定版（v1.0.5のZIP）をダウンロードし、展開する</li>
-<li>本書第1章の【実習1】に沿って作業用のプロジェクトフォルダを作り、1と2で展開したものを置く</li>
-</ol>
-</section>
-
-<section class="vol-support" id="env">
-<h2>動作環境</h2>
-<table>
-<tr><th scope="row">Praat</th><td>7.0.02（6.4.67でも動作を確認）。<a href="https://praat.org">Praatの公式サイト</a>から入手できます</td></tr>
-<tr><th scope="row">コマンドライン実行</th><td>Praat 7.0以降では、ファイルを書き出すスクリプトを <code>--FULL-TRUST</code> 付きで実行します（本書第1章1.5節）</td></tr>
-<tr><th scope="row">R</th><td>本書のデータ解析と図の作成に使用します（tidyverse・lme4・mgcvなど）</td></tr>
-</table>
-</section>
-
-<section class="vol-support" id="errata">
-<h2>正誤・既知の不具合</h2>
-<p class="small muted">現時点で報告はありません。</p>
-</section>
-
-<section class="vol-support" id="history">
-<h2>更新履歴</h2>
-<table class="log">
-<tr><th scope="row">2026年10月5日</th><td>紙版で途中を省略したスクリプトの一覧と、全文へのリンクを掲載</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>公開スクリプト v1.0.5：第8章のScript 8.5（メタデータ統合）と8.6（品質チェック）を、Script 8.4の出力から順につながるように修正</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>公開スクリプト v1.0.4：書籍全体の事実確認に合わせて書籍掲載スクリプト15本を修正（動かなかった箇所・付属データとの食い違い）、全スクリプトのライセンス表記をMIT Licenseに統一</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>公開スクリプト v1.0.3：書籍掲載スクリプト4本のPitch分析を、本書の標準である <code>To Pitch (filtered autocorrelation)</code> に統一</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>公開スクリプト v1.0.2：<code>f0_trajectory_plot.praat</code> の軸ラベルの「%」が表示されない不具合を修正</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>公開スクリプト v1.0.1：図版スクリプトのPicture windowの単位をインチに修正（cmとしていた）、書籍掲載スクリプトを本文と一致させ、ライセンス表記をMIT Licenseに統一</td></tr>
-<tr><th scope="row">2026年10月4日</th><td>実習データZIP：本書の付属データ6フォルダを収録して差し替え、パスワードを廃止（利用条件はCC BY 4.0）</td></tr>
-<tr><th scope="row">2026年9月27日</th><td>公開スクリプト v1.0.0：刊行時固定版を公開</td></tr>
-</table>
-<p class="fine">以前にダウンロードしたスクリプトやデータをお使いの場合は、最新版に置き換えてください。変更の詳細は、リポジトリの <a href="https://github.com/labphonlab/praat-book-scripts/blob/main/CHANGELOG.md">CHANGELOG.md</a> にあります。</p>
-</section>
-
-<section class="vol-support" id="contact">
-<h2>お問い合わせ</h2>
-<p>本文の誤り、スクリプトが動かない、配布物が開けないなどがありましたら、<a href="../../contact/?topic=errata&amp;item=第1巻">お問い合わせフォーム（本書を選んだ状態で開きます）</a>からお知らせください。確認のうえ、このページに掲載し、次の更新版で修正します。</p>
-<p class="fine">該当箇所（章と節、ページ、スクリプト名）と、お使いのPraatのバージョン・OSをお書き添えいただけると、確認が早くなります。</p>
-</section>
-<p class="fine" style="margin-top:40px"><a href="../../support/">音声学ライブラリ全体のサポートへ</a></p>
-
-</main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="../../">語音出版<span>GO-ON PRESS</span></a>
-<p style="margin-top:14px">音声学・音韻論の研究方法を扱う専門書と、<br>音声を測って学ぶためのアプリをつくっています。</p></div>
-<div><h2>出版物</h2><ul>
-<li><a href="../../onseigaku-library/">音声学ライブラリ</a></li>
-<li><a href="../../apps/">アプリ</a></li></ul></div>
-<div><h2>サポート</h2><ul>
-<li><a href="../../support/">書籍のサポート・正誤表</a></li>
-<li><a href="../../apps/speechscope/">SpeechScope</a></li>
-<li><a href="../../apps/sp4ev-lab/">Sp4Ev Lab</a></li></ul></div>
-<div><h2>語音出版</h2><ul>
-<li><a href="../../about/">語音出版について</a></li>
-<li><a href="../../contact/">お問い合わせ</a></li>
-<li><a href="../../privacy/">プライバシーポリシー</a></li>
-<li><a href="../../legal/">特定商取引法に基づく表記</a></li></ul></div>
-</div>
-<p class="copy">© 2026 語音出版</p>
-</div></footer>
-</body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移転しました｜音声学ライブラリ</title>
+<link rel="canonical" href="https://labphonlab.github.io/phonetics-library/support/praat/">
+<script>
+location.replace("https://labphonlab.github.io/phonetics-library/support/praat/" + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://labphonlab.github.io/phonetics-library/support/praat/">
+</head>
+<body>
+<h1>このページは移転しました</h1>
+<p>新しい場所：<a href="https://labphonlab.github.io/phonetics-library/support/praat/">https://labphonlab.github.io/phonetics-library/support/praat/</a></p>
+<p>自動で移動しないときは、上のリンクを開いてください。</p>
+</body>
+</html>

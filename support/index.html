@@ -1,129 +1,18 @@
-<!doctype html>
-<html lang="ja"><head>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>サポート｜語音出版</title>
-<meta name="description" content="音声学ライブラリ各巻の動作環境・配布物（スクリプト・Notebook・実習データ）・正誤表・更新履歴。">
-<link rel="canonical" href="https://labphonlab.github.io/gensou-shuppan-web/support/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="語音出版">
-<meta property="og:title" content="サポート｜語音出版">
-<meta property="og:description" content="音声学ライブラリ各巻の動作環境・配布物（スクリプト・Notebook・実習データ）・正誤表・更新履歴。">
-<meta property="og:url" content="https://labphonlab.github.io/gensou-shuppan-web/support/">
-<meta property="og:image" content="https://labphonlab.github.io/gensou-shuppan-web/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#10161C">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/style.css?v=a2a8c5de">
-</head><body>
-<a class="skip" href="#main">本文へ移動</a>
-<header class="site"><div class="wrap">
-<a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<nav class="site" aria-label="サイト"><ul><li><a href="../onseigaku-library/">書籍</a></li><li><a href="../apps/">アプリ</a></li><li><a href="../support/" aria-current="page">サポート</a></li><li><a href="../about/">語音出版について</a></li><li><a class="cta" href="../contact/">お問い合わせ</a></li></ul></nav>
-</div></header>
-<main class="wrap" id="main">
-<h1>サポート</h1>
-<p class="lead">音声学ライブラリ各巻の動作環境・配布物・正誤表・更新履歴です。</p>
-<p class="updated">最終更新：2026年12月10日</p>
-<nav class="toc" aria-label="巻の一覧"><ol>
-<li><a href="#vol1"><span>第1巻</span>Praatで学ぶ音声研究の方法</a></li>
-<li><a href="#vol2"><span>第2巻</span>音声分析自動化マニュアル</a></li>
-<li><a href="#vol3"><span>第3巻</span>音声研究のための統計解析</a></li>
-<li><a href="#vol4"><span>第4巻</span>実験音韻論の方法</a></li>
-<li><a href="#old-vol5"><span>旧第5巻</span>言語音声の設計図（販売終了）</a></li>
-<li><a href="#report"><span>報告</span>誤り・不具合の報告</a></li>
-</ol></nav>
-
-<div class="note">
-<b>コード・Notebookと実習素材の入手について</b><br>
-各巻のコードとNotebookは公開GitHubリポジトリを正本とし、最新版を
-<code>main</code>、刊行時点の固定版をGitHub ReleaseのZIPで提供します。<br>
-実習素材は、コードとは分けたZIPで提供します。購入者限定の素材はパスワード付きで、URLとパスワードは各書籍の巻末をご覧ください。
-</div>
-
-<section class="vol-support" id="vol1">
-<h2>第1巻　Praatで学ぶ音声研究の方法</h2>
-<p class="small">実習データ・公開スクリプト・正誤表・更新履歴は、<a href="praat/">第1巻のサポートページ</a>にまとめています。</p>
-<table>
-<tr><th scope="row">動作環境</th><td>Praat 7.0.02（6.4.67でも動作を確認）</td></tr>
-<tr><th scope="row">配布物</th><td>公開スクリプト（GitHub、MIT License）・実習データZIP（パスワードなし、CC BY 4.0）</td></tr>
-</table>
-</section>
-<section class="vol-support" id="vol2">
-<h2>第2巻　音声分析自動化マニュアル</h2>
-<table>
-<tr><th scope="row">動作環境</th><td>Google Colaboratory ＋ Parselmouth 0.4.7（内部の Praat は 6.x 系）</td></tr>
-<tr><th scope="row">公開Notebook</th><td><a href="https://github.com/labphonlab/speech-analysis-automation-notebooks">GitHubリポジトリ（main）</a></td></tr>
-<tr><th scope="row">刊行時固定版</th><td><a href="https://github.com/labphonlab/speech-analysis-automation-notebooks/releases/tag/v1.0.0">v1.0.0 Release</a></td></tr>
-<tr><th scope="row">購入者向け素材</th><td>実習用合成音声・TextGrid。URLとパスワードは本書巻末に記載</td></tr>
-</table>
-<h3>配布物</h3><p class="small">Notebook 9本は公開GitHub、実習用データは別の購入者向けZIPで提供します。</p>
-<h3>正誤・既知の不具合</h3><table><tr><th scope="row">2026年2月版（初版）</th><td>本文中の章間リンクが機能しない。旧いファイル名を参照していたため、「第8章を参照」などのリンクが開けなかった（54箇所）。付録A〜Fへのリンクも、すべて付録の先頭に移動していた。</td></tr><tr><th scope="row">2026年2月版（初版）</th><td>電子版の表紙が 1057×1687 ピクセルで、推奨解像度 1600×2560 に足りていなかった。</td></tr></table><p class="fine">いずれも2026年9月の更新版で修正しています。Kindleでお読みの場合、端末の同期で更新版に置き換わることがあります。</p>
-</section>
-<section class="vol-support" id="vol3">
-<h2>第3巻　音声研究のための統計解析</h2>
-<table>
-<tr><th scope="row">動作環境</th><td>Google Colaboratory の R ランタイム</td></tr>
-<tr><th scope="row">公開Notebook</th><td><a href="https://github.com/labphonlab/phonetics-research-statistics-support">GitHubリポジトリ（main）</a></td></tr>
-<tr><th scope="row">刊行時固定版</th><td><a href="https://github.com/labphonlab/phonetics-research-statistics-support/releases/tag/v1.0.0">v1.0.0 Release</a></td></tr>
-<tr><th scope="row">購入者向け素材</th><td>なし</td></tr>
-</table>
-<h3>配布物</h3><p class="small">各章に対応するR Notebook 19本を公開GitHubで提供します。</p>
-<h3>Colabで開く（章ごと）</h3><p class="small">リンクを押すとColab上でノートブックが開きます。開いたら「ランタイム」→「ランタイムのタイプを変更」でRに切り替えてください。</p><details><summary>章ごとのリンクを表示（全19本）</summary><table><tr><th scope="row">全章統合版</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/00_all_in_one.ipynb">00_all_in_one.ipynb</a></td></tr><tr><th scope="row">第0章　Rの基礎</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch00_programming_primer.ipynb">ch00_programming_primer.ipynb</a></td></tr><tr><th scope="row">第1章　データ整形と可視化</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch01_data_wrangling_viz.ipynb">ch01_data_wrangling_viz.ipynb</a></td></tr><tr><th scope="row">第2章　記述統計</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch02_descriptive_stats.ipynb">ch02_descriptive_stats.ipynb</a></td></tr><tr><th scope="row">第3章　回帰と分散分析</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch03_regression_anova.ipynb">ch03_regression_anova.ipynb</a></td></tr><tr><th scope="row">第4章　対比コーディング</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch04_contrast_coding.ipynb">ch04_contrast_coding.ipynb</a></td></tr><tr><th scope="row">第5章　線形混合モデル</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch05_linear_mixed_models.ipynb">ch05_linear_mixed_models.ipynb</a></td></tr><tr><th scope="row">第6章　一般化線形混合モデル</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch06_glmm.ipynb">ch06_glmm.ipynb</a></td></tr><tr><th scope="row">第7章　一般化加法混合モデル</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch07_gamm.ipynb">ch07_gamm.ipynb</a></td></tr><tr><th scope="row">第8章　ベイズ統計（brms）</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch08_bayesian_brms.ipynb">ch08_bayesian_brms.ipynb</a></td></tr><tr><th scope="row">第9章　多変量解析と関数データ解析</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch09_multivariate_fda.ipynb">ch09_multivariate_fda.ipynb</a></td></tr><tr><th scope="row">第10章　知覚実験（同定）</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch10_perception_identification.ipynb">ch10_perception_identification.ipynb</a></td></tr><tr><th scope="row">第11章　信号検出理論・順序回帰・反応時間</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch11_perception_sdt_ordinal_rt.ipynb">ch11_perception_sdt_ordinal_rt.ipynb</a></td></tr><tr><th scope="row">第12章　多重比較</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch12_multiple_comparisons.ipynb">ch12_multiple_comparisons.ipynb</a></td></tr><tr><th scope="row">第13章　検定力と標本サイズ</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch13_power_sample_size.ipynb">ch13_power_sample_size.ipynb</a></td></tr><tr><th scope="row">第14章　分類とクラスタリング</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch14_classification_clustering.ipynb">ch14_classification_clustering.ipynb</a></td></tr><tr><th scope="row">第15章　信頼性と欠測</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch15_reliability_missingness.ipynb">ch15_reliability_missingness.ipynb</a></td></tr><tr><th scope="row">第16章　報告と再現可能性</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/ch16_reporting_reproducibility.ipynb">ch16_reporting_reproducibility.ipynb</a></td></tr><tr><th scope="row">付録　targetsによるパイプライン</th><td><a href="https://colab.research.google.com/github/labphonlab/phonetics-research-statistics-support/blob/main/notebooks/10_pipeline_targets.ipynb">10_pipeline_targets.ipynb</a></td></tr></table></details>
-<h3>正誤・既知の不具合</h3><p class="small muted">現時点で報告はありません。</p>
-</section>
-<section class="vol-support" id="vol4">
-<h2>第4巻　実験音韻論の方法</h2>
-<table>
-<tr><th scope="row">動作環境</th><td>Praat 7.0.02 ＋ R</td></tr>
-<tr><th scope="row">公開Notebook</th><td><a href="https://github.com/labphonlab/jikken-onin-ron-support">GitHubリポジトリ（main）</a></td></tr>
-<tr><th scope="row">刊行時固定版</th><td><a href="https://github.com/labphonlab/jikken-onin-ron-support/releases/tag/v1.0.0">v1.0.0 Release</a></td></tr>
-<tr><th scope="row">購入者向け素材</th><td>なし</td></tr>
-</table>
-
-<h3>正誤・既知の不具合</h3><p class="small muted">現時点で報告はありません。</p>
-</section>
-<section class="vol-support" id="old-vol5">
-<h2 id="vol5">旧第5巻　言語音声の設計図（販売終了）</h2>
-<p class="small">『言語音声の設計図——13言語が明かす普遍性と多様性』は、2026年12月に電子版の販売を終えました。専門書として内容を改め、音声学ライブラリ第9巻として刊行する予定です（<a href="../onseigaku-library/#renumber">巻番号の変更について</a>）。お持ちの方のために、正誤情報をここに残します。</p>
-<h3>正誤・既知の不具合</h3><table><tr><th scope="row">初版</th><td>電子版に図版4点（調音位置図・母音空間図・子音目録分布・母音体系分布）が含まれていなかった。PDF形式で参照していたため、EPUBでは表示できなかった。</td></tr></table><p class="fine">いずれも2026年9月の更新版で修正しています。Kindleでお読みの場合、端末の同期で更新版に置き換わることがあります。</p>
-</section>
-
-<section class="vol-support" id="report">
-<h2>誤り・不具合の報告</h2>
-<p>本文の誤り、コードが動かない、配布物が開けないなどがありましたら、<a href="../contact/?topic=errata">お問い合わせフォーム</a>からお知らせください。下の一覧から書籍を選ぶと、書名を選んだ状態でフォームが開きます。確かめたうえでこのページに掲載し、次の更新版で直します。</p>
-<ul class="small">
-<li><a href="../contact/?topic=errata&amp;item=第1巻">第1巻　Praatで学ぶ音声研究の方法</a></li>
-<li><a href="../contact/?topic=errata&amp;item=第2巻">第2巻　音声分析自動化マニュアル</a></li>
-<li><a href="../contact/?topic=errata&amp;item=第3巻">第3巻　音声研究のための統計解析</a></li>
-<li><a href="../contact/?topic=errata&amp;item=第4巻">第4巻　実験音韻論の方法</a></li>
-<li><a href="../contact/?topic=errata&amp;item=旧第5巻">旧第5巻　言語音声の設計図</a></li>
-</ul>
-<p class="fine">書名・版（奥付の年月）・該当箇所（章と節、ページ、スクリプト名）をお書き添えいただけると、確認が早くなります。</p>
-</section>
-
-
-</main>
-<footer class="site"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="../">語音出版<span>GO-ON PRESS</span></a>
-<p style="margin-top:14px">音声学・音韻論の研究方法を扱う専門書と、<br>音声を測って学ぶためのアプリをつくっています。</p></div>
-<div><h2>出版物</h2><ul>
-<li><a href="../onseigaku-library/">音声学ライブラリ</a></li>
-<li><a href="../apps/">アプリ</a></li></ul></div>
-<div><h2>サポート</h2><ul>
-<li><a href="../support/">書籍のサポート・正誤表</a></li>
-<li><a href="../apps/speechscope/">SpeechScope</a></li>
-<li><a href="../apps/sp4ev-lab/">Sp4Ev Lab</a></li></ul></div>
-<div><h2>語音出版</h2><ul>
-<li><a href="../about/">語音出版について</a></li>
-<li><a href="../contact/">お問い合わせ</a></li>
-<li><a href="../privacy/">プライバシーポリシー</a></li>
-<li><a href="../legal/">特定商取引法に基づく表記</a></li></ul></div>
-</div>
-<p class="copy">© 2026 語音出版</p>
-</div></footer>
-</body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>移転しました｜音声学ライブラリ</title>
+<link rel="canonical" href="https://labphonlab.github.io/phonetics-library/support/">
+<script>
+location.replace("https://labphonlab.github.io/phonetics-library/support/" + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://labphonlab.github.io/phonetics-library/support/">
+</head>
+<body>
+<h1>このページは移転しました</h1>
+<p>新しい場所：<a href="https://labphonlab.github.io/phonetics-library/support/">https://labphonlab.github.io/phonetics-library/support/</a></p>
+<p>自動で移動しないときは、上のリンクを開いてください。</p>
+</body>
+</html>

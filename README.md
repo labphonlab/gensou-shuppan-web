@@ -1,5 +1,11 @@
 # 語音出版 サイト
 
+> **移転しました（2026-12-10）。** サイトは https://labphonlab.github.io/phonetics-library/ （リポジトリ `labphonlab/phonetics-library`）に移った。
+> このリポジトリの HTML は、すべて新しい URL への転送ページに置き換えてある（`404.html` は残りのパスを引き継いで転送する）。
+> `dl/` の ZIP と `assets/` は、初版に印刷された URL から届くように残している。ZIP を直すときは新旧の両方の `dl/` に同じファイルを置く。
+> **`tools/build.py` は今後走らせない**（転送ページを上書きしてしまう）。サイトの更新は新しいリポジトリで行う。転送ページの生成元は `books/_shared/series/onseigaku-library/site-move/`。
+> 以下は移転前の説明。
+
 語音出版の公式サイト。叢書「音声学ライブラリ」・アプリ・サポート・お問い合わせ。
 公開URL：https://labphonlab.github.io/gensou-shuppan-web/
 
