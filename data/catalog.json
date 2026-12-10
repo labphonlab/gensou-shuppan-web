@@ -1,0 +1,90 @@
+{
+  "_note": "掲載物の正本。書名・巻番号・段階は goon-press works.yaml と books/_shared/series/onseigaku-library/series.yaml に合わせる（tools/check.py が突き合わせる）。刊行・配信を確認したものだけを published / live にする。",
+  "updated": "2026-12-10",
+  "news": [
+    {"date": "2026-12-10", "text": "サイトを改装しました。お問い合わせは<a href=\"{root}contact/\">お問い合わせフォーム</a>にまとめ、アプリのサポートページとプライバシーポリシーもこのサイトに移しました。"},
+    {"date": "2026-12-10", "text": "音声学ライブラリの巻構成を改めました。第5巻以降の巻番号が変わります。旧第5巻『言語音声の設計図』は販売を終え、専門書として改訂して第9巻で刊行する予定です（<a href=\"{root}onseigaku-library/#renumber\">詳細</a>）。"},
+    {"date": "2026-11-17", "text": "iPhone・iPad アプリ <a href=\"{root}apps/sp4ev-lab/\">Sp4Ev Lab</a> の配信を始めました。"},
+    {"date": "2026-11-16", "text": "iPad アプリ <a href=\"{root}apps/speechscope/\">SpeechScope 実験音声学</a> の配信を始めました。"}
+  ],
+  "series": {
+    "name": "音声学ライブラリ",
+    "name_roman": "PHONETICS LIBRARY",
+    "lead": "音声研究の方法を、測定・自動化・統計・実験設計・記述の各面から扱う叢書です。",
+    "divisions": {
+      "survey": "概説",
+      "methods": "研究法",
+      "topics": "各論"
+    }
+  },
+  "books": [
+    {
+      "vol": 1, "works_id": "praat-book-claudecode", "division": "methods",
+      "title": "Praatで学ぶ音声研究の方法", "subtitle": "測定・自動化・コーパス分析",
+      "author": "石原健", "status": "published", "cover": "assets/covers/vol1.jpg",
+      "store": {"label": "Amazon で探す", "url": "https://www.amazon.co.jp/s?k=Praat%E3%81%A7%E5%AD%A6%E3%81%B6%E9%9F%B3%E5%A3%B0%E7%A0%94%E7%A9%B6%E3%81%AE%E6%96%B9%E6%B3%95+%E8%A8%80%E5%8F%A2%E5%87%BA%E7%89%88"},
+      "support": "support/praat/",
+      "formats": "電子版・紙版",
+      "desc": "Praatの画面操作ができる段階から、研究のために使いこなす段階へ。数百・数千のWAVファイルの一括測定、TextGridの自動処理、コーパス研究、測定の信頼性の評価、知覚実験の刺激作成、論文用の図版、再現可能な研究の実践までを扱う。説明・コマンド・スクリプトはすべてPraat 7.0.02で作成し、実機で動作を確かめている。",
+      "extras": "公開スクリプト（MIT License）・実習データ（CC BY 4.0）"
+    },
+    {
+      "vol": 2, "works_id": "speech-analysis-automation", "division": "methods",
+      "title": "音声分析自動化マニュアル", "subtitle": "Praat・Parselmouth・Google Colabによる実装",
+      "author": "石原健", "status": "published", "cover": "assets/covers/vol2.jpg",
+      "store": {"label": "Amazon", "url": "https://www.amazon.co.jp/dp/B0GNS5VNSS"},
+      "support": "support/#vol2",
+      "formats": "電子版",
+      "desc": "研究が本格化し、扱うファイルが100を超えたとき、マウス操作だけでは立ちゆかなくなる。Parselmouthを使い、Praatの測定機能をPythonから呼び出して自動化する方法を扱う。環境構築から、F0・フォルマント・スペクトルの測定、TextGrid処理、大規模バッチ処理、音声の再合成、実験刺激の生成までを、Google Colabで動くNotebookとともに示す。",
+      "extras": "公開Notebook 9本・購入者向け実習データ"
+    },
+    {
+      "vol": 3, "works_id": "phonetics-research-statistics", "division": "methods",
+      "title": "音声研究のための統計解析", "subtitle": "RとColaboratoryで学ぶ実践ハンドブック",
+      "author": "石原健", "status": "published", "cover": "assets/covers/vol3.jpg",
+      "store": {"label": "Amazon", "url": "https://www.amazon.co.jp/dp/B0HJ7G1LX7"},
+      "support": "support/#vol3",
+      "formats": "電子版",
+      "desc": "音声学を専攻する学部上級生から大学院生に向けた、RとGoogle Colaboratoryによる統計解析の実践ハンドブック。記述統計から混合効果モデル、GAMM、ベイズ推定、音声知覚データの分析、検定力の見積もりまでを扱う。コードの出力はすべて実際に実行して確かめたもので、各章の「よくある誤り」の節では、誤った分析が何を生むかを実行できるコードで示す。",
+      "extras": "章ごとのR Notebook 19本"
+    },
+    {
+      "vol": 4, "works_id": "labphon-methods", "division": "methods",
+      "title": "実験音韻論の方法", "subtitle": "音韻理論をデータで検証する",
+      "author": "石原健", "status": "published", "cover": "assets/covers/vol4.jpg",
+      "store": {"label": "Amazon で探す", "url": "https://www.amazon.co.jp/s?k=%E5%AE%9F%E9%A8%93%E9%9F%B3%E9%9F%BB%E8%AB%96%E3%81%AE%E6%96%B9%E6%B3%95+%E8%A8%80%E5%8F%A2%E5%87%BA%E7%89%88"},
+      "support": "support/#vol4",
+      "formats": "電子版",
+      "desc": "音韻理論は、どうすればデータによって検証できるのか。音響分析・産出実験・知覚実験・コーパス研究・統計モデリング・機械学習を横断しながら、実験音韻論の研究の進め方を日本語で体系的に示す方法論書。操作の解説にとどめず、それぞれの手法がどのような理論的な問いを検証するためにあるのかを軸に据える。",
+      "extras": "分析コードとNotebook（GitHub）"
+    }
+  ],
+  "upcoming": [
+    {"vol": 5, "title": "音声知覚"},
+    {"vol": 6, "title": "自発話の非流暢性"},
+    {"vol": 7, "title": "音声研究のための機械学習"},
+    {"vol": 8, "title": "相互行為音声学", "division": "topics"},
+    {"vol": 9, "title": "言語音声の設計図", "division": "survey", "note": "旧第5巻を専門書として改訂"}
+  ],
+  "apps": [
+    {
+      "id": "speechscope", "name": "SpeechScope 実験音声学", "status": "live",
+      "platform": "iPad・Apple シリコン搭載の Mac", "price": "買い切り（アプリ内課金なし）",
+      "store": "https://apps.apple.com/jp/app/id6805709595",
+      "short": "自分の声をその場でスペクトログラムに映して、実験音声学を手を動かしながら学ぶ教材アプリ。",
+      "page": "apps/speechscope/"
+    },
+    {
+      "id": "sp4ev-lab", "name": "Sp4Ev Lab", "status": "live",
+      "platform": "iPhone・iPad", "price": "基本無料（Pro は買い切りのアプリ内課金）",
+      "store": "https://apps.apple.com/jp/app/id6805709180",
+      "short": "録音した発話の波形・スペクトログラム・F0・フォルマントを測り、IPA でラベルを付ける音声分析アプリ。",
+      "page": "apps/sp4ev-lab/"
+    }
+  ],
+  "tools": [
+    {"name": "Praat JA", "kind": "デスクトップアプリ（macOS・Windows）", "short": "音声分析ソフト Praat を日本語のメニューから操作するフロントエンド。Praat 本体は同梱せず、初回起動時に公式配布元から取得する。Praat の開発者および公式プロジェクトとは関係のない非公式ソフトウェアです。"},
+    {"name": "母音フォルマントチャート", "kind": "Web ツール", "short": "自分の F1・F2 を、参照話者の値と Bark 尺度の上で重ねて比べる。PNG・CSV に書き出せる。"},
+    {"name": "音声知覚 識別課題アプリ", "kind": "Web ツール", "short": "連続体上の刺激に対する二肢強制選択の反応と反応時間をブラウザで記録し、反応率曲線をその場で描く。"}
+  ]
+}

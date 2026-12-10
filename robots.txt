@@ -1,2 +1,5 @@
 User-agent: *
+Disallow: /gensou-shuppan-web/dl/
 Disallow: /dl/
+
+Sitemap: https://labphonlab.github.io/gensou-shuppan-web/sitemap.xml
