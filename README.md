@@ -1,7 +1,9 @@
-# 言叢出版 サイト
+# 語音出版 サイト
 
-言叢出版の公式サイト。叢書「音声学ライブラリ」・アプリ・サポート・お問い合わせ。
+語音出版の公式サイト。叢書「音声学ライブラリ」・アプリ・サポート・お問い合わせ。
 公開URL：https://labphonlab.github.io/gensou-shuppan-web/
+
+（リポジトリ名と URL の `gensou-shuppan-web` は刊行済みの本に印刷されているので変えない）
 
 - GitHub Pages がリポジトリをそのまま配信する（Pages 側のビルドはない）
 - HTML は `tools/build.py` で生成し、生成物もコミットする。**生成されたページを手で直さない**
@@ -50,7 +52,7 @@ onseigaku-library/        叢書の紹介・既刊の詳細・続刊・巻番号
 apps/                     アプリ一覧、speechscope/・sp4ev-lab/ に各サポート
 support/                  書籍のサポート（praat/ は第1巻専用）
 contact/                  お問い合わせ（thanks/ は送信後）
-about/ privacy/ legal/    言叢出版について・プライバシーポリシー・特定商取引法に基づく表記
+about/ privacy/ legal/    語音出版について・プライバシーポリシー・特定商取引法に基づく表記
 dl/                       購入者限定素材ZIP・旧版互換ZIP（一覧は非公開）
 data/catalog.json         掲載物の正本
 src/                      手で書く本文の断片（先頭のコメントにパスと題）

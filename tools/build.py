@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""言叢出版サイトの生成スクリプト。
+"""語音出版サイトの生成スクリプト。
 
 GitHub Pages はビルドせずに配信する。このスクリプトは手元で実行し、生成した HTML を
 そのままコミットする（配信の仕組みは変えない）。
@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://labphonlab.github.io/gensou-shuppan-web/"
 CAT = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
 
-# お問い合わせフォームの送信先（Google フォーム。所有者 = 言叢出版の窓口アカウント）。
+# お問い合わせフォームの送信先（Google フォーム。所有者 = 語音出版の窓口アカウント）。
 # 項目 ID はフォームを作り直したら変わる。変えたら tools/check.py の FORM_FIELDS も直す。
 FORM = {
     "action": "https://docs.google.com/forms/d/e/1FAIpQLSdLhgWZYnkLQAb0KRtTE2rfhNnPIqi91j2bmAsXGkMmW2fY2g/formResponse",
@@ -38,7 +38,7 @@ NAV = [
     ("onseigaku-library/", "書籍"),
     ("apps/", "アプリ"),
     ("support/", "サポート"),
-    ("about/", "言叢出版について"),
+    ("about/", "語音出版について"),
 ]
 
 e = html.escape
@@ -58,7 +58,7 @@ def rel(path: str) -> str:
 def page(path: str, *, title: str, description: str, body: str, current: str | None = None,
          noindex: bool = False, extra_head: str = "", scripts: str = "") -> None:
     root = rel(path)
-    full_title = f"{title}｜言叢出版" if title != "言叢出版" else "言叢出版 — 音声学の専門書とアプリ"
+    full_title = f"{title}｜語音出版" if title != "語音出版" else "語音出版 — 音声学の専門書とアプリ"
     url = SITE + (path[:-len("index.html")] if path.endswith("index.html") else path)
     nav = "".join(
         f'<li><a href="{root}{href}"{" aria-current=\"page\"" if current == href else ""}>{label}</a></li>'
@@ -74,7 +74,7 @@ def page(path: str, *, title: str, description: str, body: str, current: str | N
 <meta name="description" content="{e(description)}">
 {robots}<link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="言叢出版">
+<meta property="og:site_name" content="語音出版">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{url}">
@@ -89,7 +89,7 @@ def page(path: str, *, title: str, description: str, body: str, current: str | N
 {extra_head}</head><body>
 <a class="skip" href="#main">本文へ移動</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="{root or './'}">言叢出版<span>GENSOU SHUPPAN</span></a>
+<a class="brand" href="{root or './'}">語音出版<span>GO-ON PRESS</span></a>
 <nav class="site" aria-label="サイト"><ul>{nav}<li><a class="cta" href="{root}contact/"{cta_cur}>お問い合わせ</a></li></ul></nav>
 </div></header>
 <main class="wrap" id="main">
@@ -97,7 +97,7 @@ def page(path: str, *, title: str, description: str, body: str, current: str | N
 </main>
 <footer class="site"><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="{root or './'}">言叢出版<span>GENSOU SHUPPAN</span></a>
+<div><a class="brand" href="{root or './'}">語音出版<span>GO-ON PRESS</span></a>
 <p style="margin-top:14px">音声学・音韻論の研究方法を扱う専門書と、<br>音声を測って学ぶためのアプリをつくっています。</p></div>
 <div><h2>出版物</h2><ul>
 <li><a href="{root}onseigaku-library/">音声学ライブラリ</a></li>
@@ -106,13 +106,13 @@ def page(path: str, *, title: str, description: str, body: str, current: str | N
 <li><a href="{root}support/">書籍のサポート・正誤表</a></li>
 <li><a href="{root}apps/speechscope/">SpeechScope</a></li>
 <li><a href="{root}apps/sp4ev-lab/">Sp4Ev Lab</a></li></ul></div>
-<div><h2>言叢出版</h2><ul>
-<li><a href="{root}about/">言叢出版について</a></li>
+<div><h2>語音出版</h2><ul>
+<li><a href="{root}about/">語音出版について</a></li>
 <li><a href="{root}contact/">お問い合わせ</a></li>
 <li><a href="{root}privacy/">プライバシーポリシー</a></li>
 <li><a href="{root}legal/">特定商取引法に基づく表記</a></li></ul></div>
 </div>
-<p class="copy">© 2026 言叢出版</p>
+<p class="copy">© 2026 語音出版</p>
 </div></footer>
 {scripts.replace("{root}", root)}</body></html>
 """
@@ -190,7 +190,7 @@ def build_index():
     body = f"""<section class="hero">
 <p class="eyebrow">SPEECH · LANGUAGE · METHOD</p>
 <h1>音声の研究方法を、<br>手順まで書き下ろす。</h1>
-<p>言叢出版は、音声学・音韻論の研究方法を扱う専門書と、音声を測って学ぶためのアプリをつくっています。掲載するコードは実行して確かめたものだけを載せ、確かめられていないことは、確かめられていないと書きます。</p>
+<p>語音出版は、音声学・音韻論の研究方法を扱う専門書と、音声を測って学ぶためのアプリをつくっています。掲載するコードは実行して確かめたものだけを載せ、確かめられていないことは、確かめられていないと書きます。</p>
 <div class="actions"><a class="btn primary" href="{{root}}onseigaku-library/">音声学ライブラリを見る</a><a class="btn" href="{{root}}contact/">お問い合わせ</a></div>
 </section>
 
@@ -211,7 +211,7 @@ def build_index():
 {SERVICES}
 <div class="actions"><a class="btn primary" href="{{root}}contact/?topic=request">ご依頼・ご相談はこちら</a></div>
 """
-    page("index.html", title="言叢出版",
+    page("index.html", title="語音出版",
          description="音声学・音韻論の研究方法を扱う専門書の叢書「音声学ライブラリ」と、音声を測って学ぶ iPad／iPhone アプリ。サポート・正誤表・お問い合わせ。",
          body=body)
 
@@ -409,8 +409,8 @@ def build_sp4ev():
 
 
 def build_about():
-    body = f"""<h1>言叢出版について</h1>
-<p class="lead">言叢出版（げんそう しゅっぱん）は、音声学・音韻論の研究方法を扱う専門書と、音声を測って学ぶためのソフトウェアをつくる個人の出版レーベルです。</p>
+    body = f"""<h1>語音出版について</h1>
+<p class="lead">語音出版（ごおん しゅっぱん）は、音声学・音韻論の研究方法を扱う専門書と、音声を測って学ぶためのソフトウェアをつくる個人の出版レーベルです。</p>
 <div class="prose">
 <p>研究の現場で実際に使える方法を、手順まで書き下ろすことを方針としています。掲載するコードは実行して確かめたものだけを載せ、確かめられていないことは、確かめられていないと書きます。</p>
 <p>書籍と同じ考え方で、アプリやツールもつくっています。研究で必要になった道具——音声分析の操作環境、母音の可視化、知覚実験の実施環境——を、授業や自習でそのまま使えるかたちにしたものです。</p>
@@ -418,20 +418,20 @@ def build_about():
 
 <h2>概要</h2>
 <table>
-<tr><th scope="row">名称</th><td>言叢出版（げんそう しゅっぱん）</td></tr>
-<tr><th scope="row">運営</th><td>石原　健（個人事業。屋号 言叢出版）</td></tr>
+<tr><th scope="row">名称</th><td>語音出版（ごおん しゅっぱん）</td></tr>
+<tr><th scope="row">運営</th><td>石原　健（個人事業。屋号 語音出版）</td></tr>
 <tr><th scope="row">事業内容</th><td>専門書・電子書籍の刊行、教育用ソフトウェアの制作、講演・研修、執筆・監修</td></tr>
 <tr><th scope="row">刊行物</th><td><a href="{{root}}onseigaku-library/">叢書「音声学ライブラリ」</a>、<a href="{{root}}apps/">iPad／iPhone アプリ</a></td></tr>
 <tr><th scope="row">連絡先</th><td><a href="{{root}}contact/">お問い合わせフォーム</a></td></tr>
 </table>
-<p class="fine">旧称「語音研究所」の書籍・アプリ・サポートは、すべて言叢出版が引き継いでいます。</p>
+<p class="fine">旧称「語音研究所」の書籍・アプリ・サポートは、すべて語音出版が引き継いでいます。</p>
 
 <h2>ご依頼・ご相談<span class="en">SERVICES</span></h2>
 {SERVICES}
 <div class="actions"><a class="btn primary" href="{{root}}contact/?topic=request">ご依頼・ご相談はこちら</a></div>
 """
-    page("about/index.html", title="言叢出版について",
-         description="言叢出版の方針・概要と、授業での採用・講演・執筆・共同研究などのご依頼・ご相談について。",
+    page("about/index.html", title="語音出版について",
+         description="語音出版の方針・概要と、授業での採用・講演・執筆・共同研究などのご依頼・ご相談について。",
          body=body, current="about/")
 
 
@@ -509,14 +509,14 @@ def build_contact():
 <input type="hidden" name="{FORM['type']}" id="h-type">
 </form>
 
-<p class="fine" style="margin-top:28px">送信した内容は、Google フォームを通じて言叢出版の窓口に届きます。フォームが使えない場合は、<a href="{FORM['view']}">Google フォームの画面</a>から直接お送りいただけます。</p>
+<p class="fine" style="margin-top:28px">送信した内容は、Google フォームを通じて語音出版の窓口に届きます。フォームが使えない場合は、<a href="{FORM['view']}">Google フォームの画面</a>から直接お送りいただけます。</p>
 """
     script = f"""<script>
 window.GS_CONTACT = {{topics: {topic_map}, apps: {app_names}}};
 </script>
 <script src="{{root}}assets/js/contact.js?v={ver('assets/js/contact.js')}" defer></script>"""
     page("contact/index.html", title="お問い合わせ",
-         description="言叢出版へのお問い合わせ。書籍・アプリのご質問、誤り・不具合の報告、授業での採用、講演・執筆・共同研究のご依頼。",
+         description="語音出版へのお問い合わせ。書籍・アプリのご質問、誤り・不具合の報告、授業での採用、講演・執筆・共同研究のご依頼。",
          body=body, current="contact/", scripts=script)
     thanks = """<h1>送信しました</h1>
 <p class="lead">お問い合わせありがとうございます。内容を確かめたうえで、順に返信します。</p>
@@ -531,7 +531,7 @@ def build_privacy():
 <p class="updated" style="margin-top:0">制定：2026年12月10日</p>
 <div class="prose">
 <h2>個人情報取扱事業者</h2>
-<p>石原　健（個人事業主・屋号 言叢出版。以下「当方」）が、本サイトと当方のアプリで取得する個人情報を取り扱います。所在地は、ご請求をいただいた場合に遅滞なく開示します。</p>
+<p>石原　健（個人事業主・屋号 語音出版。以下「当方」）が、本サイトと当方のアプリで取得する個人情報を取り扱います。所在地は、ご請求をいただいた場合に遅滞なく開示します。</p>
 
 <h2>取得する情報と利用目的</h2>
 <p>お問い合わせフォームにご入力いただいたお名前・メールアドレス・ご所属・お問い合わせ内容を取得します。これらは、お問い合わせへの回答と、それに必要な連絡のためにだけ使います。</p>
@@ -562,14 +562,14 @@ def build_privacy():
 <p>本ポリシーは、法令や提供するサービスの変更に応じて改定することがあります。改定後の内容は、本ページに掲載した時点から適用します。</p>
 </div>"""
     page("privacy/index.html", title="プライバシーポリシー",
-         description="言叢出版のプライバシーポリシー。お問い合わせフォームとアプリで扱う情報について。",
+         description="語音出版のプライバシーポリシー。お問い合わせフォームとアプリで扱う情報について。",
          body=body)
 
 
 def build_legal():
     body = """<h1>特定商取引法に基づく表記</h1>
 <table>
-<tr><th scope="row">販売事業者</th><td>石原　健（屋号：言叢出版）</td></tr>
+<tr><th scope="row">販売事業者</th><td>石原　健（屋号：語音出版）</td></tr>
 <tr><th scope="row">運営統括責任者</th><td>石原　健</td></tr>
 <tr><th scope="row">所在地・電話番号・メールアドレス</th><td>ご請求をいただいた場合、遅滞なく開示します。<a href="{root}contact/?topic=other">お問い合わせフォーム</a>からお申し出ください。</td></tr>
 <tr><th scope="row">お問い合わせ</th><td><a href="{root}contact/">お問い合わせフォーム</a></td></tr>
@@ -593,7 +593,7 @@ def build_legal():
 <p>本サイトの利用と当方との取引には日本法を適用します。紛争が生じた場合の第一審の専属的合意管轄裁判所は東京地方裁判所とします。ただし、消費者契約に該当する場合の管轄は法令の定めによります。</p>
 </div>"""
     page("legal/index.html", title="特定商取引法に基づく表記",
-         description="言叢出版の特定商取引法に基づく表記と免責事項。", body=body)
+         description="語音出版の特定商取引法に基づく表記と免責事項。", body=body)
 
 
 def build_404():

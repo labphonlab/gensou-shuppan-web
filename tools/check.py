@@ -3,7 +3,7 @@
 
 1. サイト内リンクの切れ（href・src が指すファイルがあるか）
 2. 掲載物と正本の食い違い（data/catalog.json と goon-press works.yaml・series.yaml）
-3. 旧屋号・旧窓口の残り（語音研究所・goonresearch.jp・info@ アドレス）
+3. 旧屋号・旧窓口の残り（言叢出版・語音研究所・goonresearch.jp・info@ アドレス）
 
 正本が手元にない環境（CI など）では 2 を飛ばす。食い違いは警告で、直すのは人が判断する。
 """
@@ -18,7 +18,7 @@ from urllib.parse import unquote, urlparse
 ROOT = Path(__file__).resolve().parent.parent
 WORKS = Path.home() / "Projects/business/goon-press/data/works.yaml"
 SERIES = Path.home() / "Projects/books/_shared/series/onseigaku-library/series.yaml"
-LEGACY = re.compile(r"語音研究所|goonresearch\.jp|info@goonresearch|go\.on\.research|Go-on Research")
+LEGACY = re.compile(r"言叢|GENSOU SHUPPAN|語音研究所|goonresearch\.jp|info@goonresearch|go\.on\.research|Go-on Research")
 
 problems = 0
 
